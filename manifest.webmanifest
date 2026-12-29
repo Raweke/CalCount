@@ -1,0 +1,17 @@
+{
+  "name": "CalCount",
+  "short_name": "CalCount",
+  "description": "Calcule les doses de tes aliments selon ton objectif de calories.",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffc933",
+  "theme_color": "#ffc933",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

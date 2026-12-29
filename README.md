@@ -4,7 +4,12 @@ Appli web qui calcule les doses de tes aliments selon ton objectif de calories d
 
 ## Utilisation
 
-Ouvre `index.html` dans un navigateur. Il n'y a rien à installer.
+Active GitHub Pages (Settings, Pages, branche `main`, dossier `/ (root)`), puis ouvre l'adresse sur ton téléphone.
+
+- iPhone : Safari, Partager, « Sur l'écran d'accueil ».
+- Android : Chrome, menu, « Ajouter à l'écran d'accueil » ou « Installer l'application ».
+
+Après une première ouverture, l'appli marche aussi hors ligne.
 
 1. Règle ton objectif de calories en haut de la page.
 2. Repas déjà pris : choisis « Déjà mangé », ajoute les aliments et leurs grammes.
@@ -20,4 +25,4 @@ Ouvre `index.html` dans un navigateur. Il n'y a rien à installer.
 
 ## Code
 
-Tout est dans `index.html` : la liste des aliments (`FOODS`), les limites de doses par type d'aliment (`CAT`) et le calcul (`solve` et `compute`).
+`manifest.webmanifest`, `sw.js` et `icons/` servent à l'installation et au mode hors ligne. Le reste est dans `index.html` : la liste des aliments (`FOODS`), les limites de doses par type d'aliment (`CAT`) et le calcul (`solve` et `compute`).

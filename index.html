@@ -3,6 +3,13 @@
 <title>Mes doses du jour</title>
 <meta name="claude:search" content="Compteur de calories en français qui calcule les doses. On règle son objectif de calories, on ajoute ses aliments au matin, midi, goûter ou soir, et la page donne les grammes de chaque aliment, ajustables avec plus et moins. Une assiette sur fond jaune montre les calories restantes. Autres noms : calculateur de portions, journal alimentaire, tracker de repas.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffc933" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#4b1f58" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CalCount">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1d0f22);--ink:light-dark(#2a1230,#f8eef7);--soft:light-dark(#6a5570,#c5b0c9);--band:light-dark(#ffc933,#4b1f58);--line:light-dark(#e6dce8,#432a4a);--fill:light-dark(#f6f0f7,#2c1933);--btn:light-dark(#2a1230,#ffc933);--btnink:light-dark(#fff,#2a1230);--red:light-dark(#c62a15,#ff8b75)}
@@ -333,4 +340,5 @@ async function boot(s){const T=p=>Promise.race([p,new Promise(r=>setTimeout(r,10
  if(s?.f){$('form').hidden=!s.open;for(const k in s.f)if($(k))$(k).value=s.f[k];results()}}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({cur,date,open:!$('form').hidden,f:Object.fromEntries(['search','f-n','f-k','f-d','f-p','f-g','f-l','f-c'].map(i=>[i,$(i).value]))}));
 hot?.ready?hot.ready(boot):boot(hot?.data);
+if('serviceWorker'in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }</script></body></html>
